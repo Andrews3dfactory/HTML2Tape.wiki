@@ -70,7 +70,7 @@ index.html
 ```
 
 ### **Option B — Use the GitHub Pages link**
-[GitHub Page](https://[andrews3dfactory.github.io/HTML2Tape/](https://andrews3dfactory.github.io/HTML2Tape/))
+[GitHub Page](https://andrews3dfactory.github.io/HTML2Tape/)
 
 
 ---
